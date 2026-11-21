@@ -8,7 +8,7 @@ __lua__
 
 --static values,
 --identifiers of game elements
---such as sprites, flags, sizes
+--etc: sprite, flag, size, color
 --makes it easier to access them
 
 --sprites
@@ -23,11 +23,17 @@ c_flg = {
 	kills = 2
 }
 
+--colors
+c_col = {
+	black = 0,
+	white = 7
+}
+
 --standalone variables--
 
---data which not resets
---when the game is resets
---such as high scores
+--data that does not reset,
+--when the game resets
+--etc: high scores
 
 highscore = 0
 
@@ -86,7 +92,7 @@ function upd_plr()
 		--revert to old position
 		plr.x = old_x
 		plr.y = old_y
-	end--if collision
+	end--if collision with wall
 end--upd_plr
 
 -- draw player
