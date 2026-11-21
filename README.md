@@ -1,6 +1,6 @@
 # Game Name
 
-One or two sentences explaining the game.
+*One or two sentences explaining the game.*
 
 ![Game screenshot or GIF](docs/gameplay.gif)
 
