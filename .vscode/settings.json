@@ -5,6 +5,7 @@
     "git.postCommitCommand": "sync",
     "git.confirmSync": false,
     "git.enableSmartCommit": true,
+    "chat.useAgentsMdFile": true,
     "files.autoSave": "afterDelay",
     "line-length-checker.lineLength": 32,
     "line-length-checker.blacklist": [
@@ -25,8 +26,8 @@
         "editor.rulers": [
             32
         ],
-        "editor.detectIndentation": false,
         "editor.defaultFormatter": "PollywogGames.pico8-ls",
+        "editor.detectIndentation": false,
         "editor.tabSize": 4,
         "editor.insertSpaces": false
     },
@@ -34,8 +35,17 @@
         "editor.rulers": [
             32
         ],
-        "editor.detectIndentation": false,
         "editor.defaultFormatter": "PollywogGames.pico8-ls",
+        "editor.detectIndentation": false,
+        "editor.tabSize": 4,
+        "editor.insertSpaces": false
+    },
+        "[lua]": {
+        "editor.rulers": [
+            32
+        ],
+        "editor.defaultFormatter": "PollywogGames.pico8-ls",
+        "editor.detectIndentation": false,
         "editor.tabSize": 4,
         "editor.insertSpaces": false
     },
