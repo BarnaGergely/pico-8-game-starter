@@ -5,6 +5,14 @@
     "git.postCommitCommand": "sync",
     "git.confirmSync": false,
     "git.enableSmartCommit": true,
+    "git.branchProtection": [
+        "main",
+        "master",
+        "Main",
+        "Master",
+        "stable",
+        "Stable"
+    ],
     "chat.useAgentsMdFile": true,
     "files.autoSave": "afterDelay",
     "line-length-checker.lineLength": 32,
