@@ -1,5 +1,5 @@
 {
-    "pico8runner.pico8Path": "C:\\Program Files (x86)\\PICO-8\\pico8.exe",
+    "pico8runner.pico8Path": "D:/pico-8-game-starter/dependencies/pico-8/pico8.exe",
     "pico8runner.cartridgePath": "src/awesome_game.p8",
     "git.autofetch": true,
     "git.postCommitCommand": "sync",
@@ -28,7 +28,8 @@
         "**/*.css",
         "**/*.xml",
         "**/*.yml",
-        "**/*.yaml"
+        "**/*.yaml",
+        "**/*.gitignore",
     ],
     "[pico-8]": {
         "editor.rulers": [
